@@ -1,0 +1,8 @@
+{
+  "appId": "com.vn.lichvannien",
+  "appName": "Lịch Vạn Niên",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#8B1A1A"
+  }
+}

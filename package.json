@@ -1,0 +1,16 @@
+{
+  "name": "lich-van-nien",
+  "version": "1.1.0",
+  "description": "Ứng dụng Lịch Vạn Niên Việt Nam - Âm Dương lịch, Nhắc ngày kỷ niệm & Hình nền Lịch Màn hình khóa",
+  "private": true,
+  "scripts": {
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
